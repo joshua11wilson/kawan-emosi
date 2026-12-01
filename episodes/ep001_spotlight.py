@@ -7,7 +7,7 @@ from ke_lib import *
 TITLE = "Kenapa Kita Merasa Selalu Diperhatikan?"
 YT_TITLE = "Kenapa Kita Merasa Selalu Diperhatikan? #shorts"
 SLUG = "001-spotlight-effect"
-VOICE = "id-ID-GadisNeural"
+VOICE = "id-ID-ArdiNeural"
 CATEGORY = "Sosialisasi & percaya diri"
 
 LINES = [
@@ -19,7 +19,7 @@ LINES = [
  "Jadi pas grogi, tarik napas. Sorotannya, nggak seterang itu.",
  "Kirim ke teman yang gampang malu, dan follow kawan emosi. Nah, jujur deh,",
 ]
-RATE = "+18%"
+RATE = "+15%"
 MIN_DUR = [3.8, 3.2, 4.6, 4.6, 4.6, 4.4, 4.4]
 SEND_CTA = "Kirim ke teman yang gampang malu!"
 

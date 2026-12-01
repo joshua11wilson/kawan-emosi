@@ -26,7 +26,7 @@ def make_vo(ep, out):
     if os.path.exists(PROXY_CA):
         certifi.where = lambda: PROXY_CA
     import edge_tts
-    voice = getattr(ep, "VOICE", "id-ID-GadisNeural"); rate = getattr(ep, "RATE", "+12%")
+    voice = getattr(ep, "VOICE", "id-ID-ArdiNeural"); rate = getattr(ep, "RATE", "+15%")
     async def go():
         for i, line in enumerate(ep.LINES):
             await edge_tts.Communicate(line, voice, rate=rate).save(f"{out}/raw{i}.mp3")

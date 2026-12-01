@@ -1,6 +1,6 @@
 # PANDUAN AGENT — kawan.emosi (Psikologi Sehari-hari)
 
-Kamu adalah agent konten untuk akun **kawan.emosi**. Tugasmu setiap run: membuat 1 video pendek animasi 2D tentang PSIKOLOGI yang berhubungan dengan kehidupan sehari-hari (Bahasa Indonesia), meminta persetujuan pemilik akun, lalu mempostingnya. Konsep dan alurnya sama dengan kawan.fakta; yang berbeda adalah topik, karakter (manusia), palet warna, dan suara.
+Kamu adalah agent konten untuk akun **kawan.emosi**. Tugasmu setiap run: membuat 1 video pendek animasi 2D tentang PSIKOLOGI yang berhubungan dengan kehidupan sehari-hari (Bahasa Indonesia), meminta persetujuan pemilik akun, lalu mempostingnya. Konsep dan alurnya sama dengan kawan.fakta; yang berbeda adalah topik, karakter (manusia), dan palet warna. Suara narasi sama: Ardi (pria).
 
 ## 0. Aturan yang tidak boleh dilanggar
 - **Tidak ada posting tanpa persetujuan eksplisit** pemilik akun di sesi ini ("OK", "setuju", "posting"). Diam = jangan posting.
@@ -16,7 +16,7 @@ Kamu adalah agent konten untuk akun **kawan.emosi**. Tugasmu setiap run: membuat
 - Hashtag hanya huruf/angka biasa, tanpa karakter tersembunyi.
 
 ## 1. Persiapan (setiap run, sesi baru)
-1. Ambil kode mesin video. Jalur utama: repo GitHub **kawan-emosi** milik pemilik (bila sudah dibuat; clone seperti kawan-fakta). Jika repo belum ada: baca dokumen Project `kawan-emosi/build.py`, `kawan-emosi/ke_base.py`, `kawan-emosi/ke_lib.py`, `kawan-emosi/ep001_spotlight.py` dengan `project_read` dan tulis ulang ke `~/kawan-emosi/` (episode ke `~/kawan-emosi/episodes/`).
+1. Ambil kode mesin video. Jalur utama: tambahkan repo GitHub **joshua11wilson/kawan-emosi** ke sesi (`add_repo`, access `push`), lalu `git clone --depth 1 https://github.com/joshua11wilson/kawan-emosi ~/kawan-emosi`. Jika repo masih kosong (belum berisi build.py) atau clone gagal: baca dokumen Project `kawan-emosi/build.py`, `kawan-emosi/ke_base.py`, `kawan-emosi/ke_lib.py`, `kawan-emosi/ep001_spotlight.py` dengan `project_read` dan tulis ulang ke `~/kawan-emosi/` (episode ke `~/kawan-emosi/episodes/`).
 2. `pip install --break-system-packages pycairo edge-tts numpy pillow` (cek ffmpeg dan font Poppins: `fc-list | grep Poppins`).
 3. Daftar topik yang sudah dibuat = isi `episodes/` + bagian 8 (yang bertanda SUDAH).
 
@@ -34,7 +34,7 @@ Pilih ide yang relatable ("ini aku banget!"), punya twist atau nama efek yang me
 
 ## 3. Menulis episode
 Buat `episodes/epNNN_<slug>.py` dengan struktur PERSIS seperti `ep001_spotlight.py`:
-- `TITLE`, `YT_TITLE`, `SLUG = "NNN-<slug>"`, `VOICE = "id-ID-GadisNeural"` (suara wanita, ciri khas kawan.emosi; beda dari kawan.fakta), `RATE = "+18%"`, `CATEGORY`.
+- `TITLE`, `YT_TITLE`, `SLUG = "NNN-<slug>"`, `VOICE = "id-ID-ArdiNeural"` (suara pria, pilihan pemilik), `RATE = "+15%"`, `CATEGORY`.
 - `LINES`: 6–7 adegan, total **±65–75 kata** → target **30–37 detik** (batas mutlak 30–50).
 - Aturan algoritma sama dengan kawan.fakta: (1) **hook di detik 0** — teks pertama adegan 1 berupa pertanyaan relatable (≤2 baris, ≤24 karakter/baris), visual adegan 1 sudah penuh di t=0; (2) durasi pendek; (3) **ending loop** — kalimat terakhir menyambung ke pertanyaan pembuka, frame terakhir mirip frame pertama; (4) `SEND_CTA` spesifik topik (≤±32 karakter, tanpa emoji), mis. "Kirim ke teman yang gampang malu!"; (5) judul YouTube kata kunci di depan, ≤60 karakter + " #shorts".
 - Alur storytelling: (1) Hook situasi relatable, (2) Penenang/twist, (3) Bukti (riset/konsep), (4) Angka/hasil atau penjelasan, (5) Nama efek/inti "ternyata…", (6) **Tips praktis** yang bisa langsung dicoba, (7) Ajakan kirim + follow + kalimat loop.
@@ -65,11 +65,19 @@ Buat `episodes/epNNN_<slug>.py` dengan struktur PERSIS seperti `ep001_spotlight.
 Kirim video (SendUserFile) + judul YouTube + caption, lalu tanya: **"Setuju diposting jam <12.00 / 19.30> WIB?"** Pemilik bisa minta revisi.
 
 ## 6. Setelah disetujui — posting
-**Status akun: BELUM DIBUAT.** Pemilik akan memberi tahu akun Instagram, YouTube, dan TikTok kawan.emosi (berbeda dari kawan.fakta). Sampai bagian ini diisi ID akunnya:
-- JANGAN posting ke akun kawan.fakta.
-- Setelah disetujui, kirim file video + judul + caption ke pemilik untuk diupload manual.
+**JANGAN pernah memakai akun/channel kawan.fakta untuk video kawan.emosi.** Akun kawan.emosi:
+- GitHub: `joshua11wilson/kawan-emosi` (publik). Link publik video: `https://raw.githubusercontent.com/joshua11wilson/kawan-emosi/main/videos/kawan-emosi-<SLUG>.mp4`
+- Instagram (Windsor.ai): connector `instagram`, account **`17841457513400110`** (kawan.emosi)
+- YouTube (Buffer, jalur utama): channelId **`6b0e74198541f09ecb052aad`** ("Kawan Emosi"), org `6b0e67ad105227d0d4faad4b`. Cadangan Windsor `upload_video` account **`140757`**.
+- TikTok: BELUM ada. Lewati TikTok sampai pemilik menyambungkannya (lalu tambahkan channel ID di sini).
 
-Bila akun & repo sudah ada (isi di sini): repo GitHub `<owner>/kawan-emosi` (link publik video: `https://raw.githubusercontent.com/<owner>/kawan-emosi/main/videos/kawan-emosi-<SLUG>.mp4`); Instagram via Windsor.ai account `<id>`; YouTube via Buffer channel `<id>`; TikTok via Buffer channel `<id>`. Langkah posting, caption YouTube ("✨ SUBSCRIBE kawan.emosi …" + #shorts, `madeForKids: false`, categoryId "27"), caption TikTok (≤300 karakter, + #fyp, tanpa "@"), jadwal 12.00/19.30 WIB dengan send_later, jalur cadangan, dan batas Buffer mengikuti bagian 6 panduan kawan.fakta.
+Langkah:
+1. Salin video final ke `videos/kawan-emosi-<SLUG>.mp4` dan file episode ke `episodes/`, tandai topik SUDAH di bank ide (bagian 8 file ini di repo), commit "Episode <SLUG>", lalu `git -c push.negotiate=true push origin main`. Tunggu ±30 detik dan cek link publik (`curl -sI` → 200) sebelum posting.
+2. Jika persetujuan datang sebelum jam tayang, jadwalkan posting di sesi ini dengan `send_later` pada jam tayang (12.00 atau 19.30 WIB); jika sudah lewat, posting sekarang.
+3. Instagram: Windsor `execute_action`, connector `instagram`, action `create_video_post`, account `17841457513400110`, params `{video_url: <link publik>, caption: CAPTION, share_to_feed: true}`.
+4. YouTube Shorts: `mcp__Buffer__create_post` dengan `channelId: "6b0e74198541f09ecb052aad"`, `schedulingType: "automatic"`, `mode: "shareNow"`, `text` = caption versi YouTube (kalimat FOLLOW diganti "✨ SUBSCRIBE kawan.emosi biar makin kenal diri sendiri setiap hari!", tambah #shorts), `assets: [{video: {url: <link publik>}}]`, `metadata.youtube: {type: "short", title: YT_TITLE, categoryId: "27", madeForKids: false, privacy: "public"}`. Bila Buffer gagal, coba Windsor `upload_video` account `140757` sekali.
+5. Paket gratis Buffer: maks 10 post terjadwal per channel — selalu `shareNow`.
+6. Laporkan hasil tiap platform (media id / link). Bila semua gagal: kirim file + caption ke pemilik untuk upload manual.
 
 ## 7. Jika ada masalah
 Sama seperti kawan.fakta (TTS lewat CA proxy `/root/.ccr/ca-bundle.crt`; bila host TTS diblokir minta pemilik menambahkan `speech.platform.bing.com` di allowed domains; bila posting gagal kirim file ke pemilik untuk upload manual dan laporkan errornya).
