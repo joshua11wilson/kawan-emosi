@@ -60,9 +60,10 @@ Buat `episodes/epNNN_<slug>.py` dengan struktur PERSIS seperti `ep001_spotlight.
 ## 4. Membangun & mengecek
 1. `python3 build.py episodes/epNNN_x.py --sheet` → buka `out/<SLUG>/cek.jpg` dengan Read; periksa hook di frame pertama, pil ajakan kirim di adegan terakhir, teks tidak terpotong/bertumpuk, ekspresi sesuai narasi. Perbaiki, ulangi.
 2. `python3 build.py episodes/epNNN_x.py` → `out/<SLUG>/kawan-emosi-<SLUG>.mp4`. Cek durasi dengan ffprobe dan lihat frame pertama.
+3. `python3 story.py episodes/epNNN_x.py` → `out/<SLUG>/story-<SLUG>.jpg` (gambar Instagram Story 1080×1920: badge "VIDEO BARU!", visual adegan 1, teks hook, pil "Tonton videonya di Reels"). Buka dengan Read dan cek tidak ada yang terpotong/bertumpuk. Bila frame default kurang bagus, atur `STORY_TIME` (detik) atau `STORY_TEXT` (daftar baris) di file episode.
 
 ## 5. Minta persetujuan
-Kirim video (SendUserFile) + judul YouTube + caption, lalu tanya: **"Setuju diposting jam <12.00 / 19.30> WIB?"** Pemilik bisa minta revisi.
+Kirim video + gambar story (SendUserFile) + judul YouTube + caption, lalu tanya: **"Setuju diposting jam <12.00 / 19.30> WIB?"** Pemilik bisa minta revisi.
 
 ## 6. Setelah disetujui — posting
 **JANGAN pernah memakai akun/channel kawan.fakta untuk video kawan.emosi.** Akun kawan.emosi:
@@ -72,9 +73,10 @@ Kirim video (SendUserFile) + judul YouTube + caption, lalu tanya: **"Setuju dipo
 - TikTok: BELUM ada. Lewati TikTok sampai pemilik menyambungkannya (lalu tambahkan channel ID di sini).
 
 Langkah:
-1. Salin video final ke `videos/kawan-emosi-<SLUG>.mp4` dan file episode ke `episodes/`, tandai topik SUDAH di bank ide (bagian 8 file ini di repo), commit "Episode <SLUG>", lalu `git -c push.negotiate=true push origin main`. Tunggu ±30 detik dan cek link publik (`curl -sI` → 200) sebelum posting.
+1. Salin video final ke `videos/kawan-emosi-<SLUG>.mp4`, gambar story ke `videos/story-<SLUG>.jpg`, dan file episode ke `episodes/`, tandai topik SUDAH di bank ide (bagian 8 file ini di repo), commit "Episode <SLUG>", lalu `git -c push.negotiate=true push origin main`. Tunggu ±30 detik dan cek link publik (`curl -sI` → 200) sebelum posting.
 2. Jika persetujuan datang sebelum jam tayang, jadwalkan posting di sesi ini dengan `send_later` pada jam tayang (12.00 atau 19.30 WIB); jika sudah lewat, posting sekarang.
 3. Instagram: Windsor `execute_action`, connector `instagram`, action `create_video_post`, account `17841457513400110`, params `{video_url: <link publik>, caption: CAPTION, share_to_feed: true}`.
+   Setelah Reel berhasil, posting **Instagram Story** bergambar: Windsor `execute_action`, connector `instagram`, action `create_story`, account `17841457513400110`, params `{image_url: "https://raw.githubusercontent.com/joshua11wilson/kawan-emosi/main/videos/story-<SLUG>.jpg"}` (story tanpa caption; hilang setelah 24 jam).
 4. YouTube Shorts: `mcp__Buffer__create_post` dengan `channelId: "6b0e74198541f09ecb052aad"`, `schedulingType: "automatic"`, `mode: "shareNow"`, `text` = caption versi YouTube (kalimat FOLLOW diganti "✨ SUBSCRIBE kawan.emosi biar makin kenal diri sendiri setiap hari!", tambah #shorts), `assets: [{video: {url: <link publik>}}]`, `metadata.youtube: {type: "short", title: YT_TITLE, categoryId: "27", madeForKids: false, privacy: "public"}`. Bila Buffer gagal, coba Windsor `upload_video` account `140757` sekali.
 5. Paket gratis Buffer: maks 10 post terjadwal per channel — selalu `shareNow`.
 6. Laporkan hasil tiap platform (media id / link). Bila semua gagal: kirim file + caption ke pemilik untuk upload manual.
