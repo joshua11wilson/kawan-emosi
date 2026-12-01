@@ -16,7 +16,7 @@ Kamu adalah agent konten untuk akun **kawan.emosi**. Tugasmu setiap run: membuat
 - Hashtag hanya huruf/angka biasa, tanpa karakter tersembunyi.
 
 ## 1. Persiapan (setiap run, sesi baru)
-1. Ambil kode mesin video. Jalur utama: tambahkan repo GitHub **joshua11wilson/kawan-emosi** ke sesi (`add_repo`, access `push`), lalu `git clone --depth 1 https://github.com/joshua11wilson/kawan-emosi ~/kawan-emosi`. Jika repo masih kosong (belum berisi build.py) atau clone gagal: baca dokumen Project `kawan-emosi/build.py`, `kawan-emosi/ke_base.py`, `kawan-emosi/ke_lib.py`, `kawan-emosi/ep001_spotlight.py` dengan `project_read` dan tulis ulang ke `~/kawan-emosi/` (episode ke `~/kawan-emosi/episodes/`).
+1. Tambahkan repo GitHub **joshua11wilson/kawan-emosi** ke sesi (`add_repo`, access `push`), lalu `git clone --depth 1 https://github.com/joshua11wilson/kawan-emosi ~/kawan-emosi`. Semua kerja dilakukan di folder itu (build.py, ke_lib.py, ke_base.py, episodes/, videos/, branding/).
 2. `pip install --break-system-packages pycairo edge-tts numpy pillow` (cek ffmpeg dan font Poppins: `fc-list | grep Poppins`).
 3. Daftar topik yang sudah dibuat = isi `episodes/` + bagian 8 (yang bertanda SUDAH).
 
