@@ -5,7 +5,8 @@ Hasil:      out/funfact/funfact-<SLUG>.jpg  (1080x1350 JPEG, siap untuk create_i
 
 File fun fact (lihat PANDUAN.md bagian 9) berisi:
   SLUG     = "NNN-<slug>"
-  EPISODE  = "<SLUG episode video yang jadi acuan topik>"
+  DATE     = "YYYY-MM-DD"
+  CATEGORY = "<kategori bagian 2 PANDUAN>"  # topik acak, beda dari semua Reels
   BIG      = "90%"                # opsional: angka/kata besar (≤6 karakter); None bila tidak ada
   BIG_SUB  = "yakin benar"        # opsional: keterangan kecil di bawah angka besar
   LINES    = ["baris *sorot*", ...]  # 2–5 baris, ≤26 karakter/baris, *kata* = disorot kuning
