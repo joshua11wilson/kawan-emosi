@@ -85,7 +85,7 @@ Langkah:
 Sama seperti kawan.fakta (TTS lewat CA proxy `/root/.ccr/ca-bundle.crt`; bila host TTS diblokir minta pemilik menambahkan `speech.platform.bing.com` di allowed domains; bila posting gagal kirim file ke pemilik untuk upload manual dan laporkan errornya).
 
 ## 8. Bank ide topik (tandai SUDAH; boleh tambah ide baru)
-**Kesehatan mental:** Kenapa overthinking makin parah di malam hari · Burnout vs capek biasa · Kenapa scroll HP bikin makin lelah · Teknik grounding 5-4-3-2-1 saat cemas · Kenapa menulis jurnal bikin lega · Tidur kurang bikin emosi gampang meledak
+**Kesehatan mental:** Kenapa overthinking makin parah di malam hari · Burnout vs capek biasa · Kenapa scroll HP bikin makin lelah · Teknik grounding 5-4-3-2-1 saat cemas · Kenapa menulis jurnal bikin lega · Tidur kurang bikin emosi gampang meledak (SUDAH)
 **Kesehatan jiwa & gangguan mental:** Sedih biasa vs depresi (tanda & kapan minta bantuan) · Serangan panik itu apa · OCD bukan sekadar suka rapi · Mitos: ke psikolog = "gila" · Seasonal/ cuaca mendung & mood · Kenapa curhat itu menolong
 **Komunikasi:** Pakai kalimat "aku merasa…" bukan "kamu selalu…" · Mendengarkan aktif · Kenapa nada pesan teks gampang disalahpahami (SUDAH) · Cara menolak tanpa merasa bersalah · Kenapa diam sebentar sebelum menjawab itu kuat
 **Sosialisasi & percaya diri:** Spotlight effect (SUDAH) · Pratfall effect: salah kecil bikin kamu lebih disukai · Mere-exposure effect: makin sering ketemu makin suka · Kenapa kita lupa nama orang setelah kenalan · Liking gap: orang lebih suka kamu dari yang kamu kira · Benjamin Franklin effect
