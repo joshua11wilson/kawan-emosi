@@ -91,7 +91,7 @@ Sama seperti kawan.fakta (TTS lewat CA proxy `/root/.ccr/ca-bundle.crt`; bila ho
 **Sosialisasi & percaya diri:** Spotlight effect (SUDAH) · Pratfall effect: salah kecil bikin kamu lebih disukai · Mere-exposure effect: makin sering ketemu makin suka (SUDAH) · Kenapa kita lupa nama orang setelah kenalan · Liking gap: orang lebih suka kamu dari yang kamu kira · Benjamin Franklin effect
 **Asmara & cinta:** 5 bahasa cinta (dan kritiknya) · Kenapa jatuh cinta bikin susah fokus · Tanda hubungan sehat vs toxic · Pertengkaran sehat: rasio 5:1 Gottman (SUDAH) · Kenapa "ghosting" terasa menyakitkan · Attachment style secara sederhana
 **Keluarga:** Kenapa kita gampang kesal ke keluarga sendiri · Cara ngobrol sama orang tua beda generasi · Sibling rivalry itu normal · Pujian proses vs pujian hasil (Carol Dweck) · Waktu makan bersama keluarga & kesejahteraan
-**Efek/bias unik:** Zeigarnik effect (tugas belum selesai terus kepikiran) · Negativity bias · Dunning-Kruger · Bystander effect · Halo effect · Peak-end rule (SUDAH) · Imposter syndrome
+**Efek/bias unik:** Zeigarnik effect (tugas belum selesai terus kepikiran) · Negativity bias · Dunning-Kruger · Bystander effect (SUDAH) · Halo effect · Peak-end rule (SUDAH) · Imposter syndrome
 
 ## 9. Fun Fact harian (post gambar Instagram, tayang 15.00 WIB)
 Permintaan pemilik (2 Des 2026): setiap hari pukul 15.00 WIB posting 1 gambar "Fun Fact Psikologi" di feed Instagram kawan.emosi. Diposting otomatis seperti video; aturan bagian 0 (berbasis bukti, cek ≥2 sumber, aman untuk kesehatan mental, tanpa tokoh nyata/SARA/politik) berlaku penuh. Kalau ragu, JANGAN posting — kirim file ke pemilik dan jelaskan.
