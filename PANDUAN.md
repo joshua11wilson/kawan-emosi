@@ -87,7 +87,7 @@ Sama seperti kawan.fakta (TTS lewat CA proxy `/root/.ccr/ca-bundle.crt`; bila ho
 **Komunikasi:** Pakai kalimat "aku merasa…" bukan "kamu selalu…" (SUDAH) · Mendengarkan aktif (SUDAH) · Kenapa nada pesan teks gampang disalahpahami (SUDAH) · Cara menolak tanpa merasa bersalah (SUDAH) · Kenapa diam sebentar sebelum menjawab itu kuat
 **Sosialisasi & percaya diri:** Spotlight effect (SUDAH) · Pratfall effect: salah kecil bikin kamu lebih disukai (SUDAH) · Mere-exposure effect: makin sering ketemu makin suka (SUDAH) · Kenapa kita lupa nama orang setelah kenalan (SUDAH) · Liking gap: orang lebih suka kamu dari yang kamu kira (SUDAH) · Benjamin Franklin effect
 **Asmara & cinta:** 5 bahasa cinta (dan kritiknya) · Kenapa jatuh cinta bikin susah fokus · Tanda hubungan sehat vs toxic · Pertengkaran sehat: rasio 5:1 Gottman (SUDAH) · Kenapa "ghosting" terasa menyakitkan · Attachment style secara sederhana
-**Keluarga:** Kenapa kita gampang kesal ke keluarga sendiri · Cara ngobrol sama orang tua beda generasi · Sibling rivalry itu normal · Pujian proses vs pujian hasil (Carol Dweck) (SUDAH) · Waktu makan bersama keluarga & kesejahteraan
+**Keluarga:** Kenapa kita gampang kesal ke keluarga sendiri · Cara ngobrol sama orang tua beda generasi · Sibling rivalry itu normal · Pujian proses vs pujian hasil (Carol Dweck) (SUDAH) · Waktu makan bersama keluarga & kesejahteraan (SUDAH, ep021)
 **Efek/bias unik:** Zeigarnik effect (tugas belum selesai terus kepikiran) (SUDAH, ep020 versi rencana Masicampo & Baumeister) · Negativity bias (SUDAH) · Dunning-Kruger · Bystander effect (SUDAH) · Halo effect (SUDAH) · Peak-end rule (SUDAH) · Imposter syndrome (SUDAH)
 
 ## 9. Fun Fact harian — DINONAKTIFKAN
